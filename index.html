@@ -1242,8 +1242,50 @@ a:focus-visible, button:focus-visible {
 <button class="f-btn" onclick="filterBlog('talk',this)">Talks</button>
 <button class="f-btn" onclick="filterBlog('grant',this)">Grants</button>
 <button class="f-btn" onclick="filterBlog('service',this)">Service</button>
+<button class="f-btn" onclick="filterBlog('genai',this)">How I use GenAI</button>
 </div>
 <!-- ── POSTS — add new ones here at the top ── -->
+<article class="blog-post" data-cat="genai">
+  <div class="post-inner">
+    <div class="post-meta">
+      <span class="post-date">Dec 2026</span>
+      <span class="badge" style="background:var(--green-bg);color:var(--green);">Research Integrity</span>
+    </div>
+    <div class="post-title">Transparency Statement: How I Use Generative AI in My Research</div>
+    <div class="post-body collapsible">
+      <p>There was a time when navigating complex concepts and repetitive research tasks felt overwhelming and consumed countless hours. The arrival of Generative AI genuinely excited me—it opened new ways to optimize my workflow and accelerate learning. Yet, the more I worked with it, the more I realized that working in <strong>healthcare and education</strong> demands a much higher bar of responsibility, honesty, and transparency, where every finding must be explainable, accurate, and trustworthy.</p>
+      <p>I do not want my own knowledge and critical thinking skills to fade through over-reliance on automation. As someone who also cares deeply about the environment, I am mindful that "using a sledgehammer to crack a nut"—turning to energy-intensive AI models for trivial tasks—comes with a real carbon footprint. For these reasons, I deliberately discipline how I use these tools. Below are the personal principles that guide my use of Generative AI:</p>
+      <p><strong>Core Principle</strong></p>
+      <ul>
+        <li>AI acts strictly as a <em>supporting tool</em>, never as an autonomous author, analyst, or decision-maker.</li>
+        <li>Every analytical choice, statistical interpretation, citation, and written claim is reviewed, verified, and owned by me as the researcher.</li>
+      </ul>
+      <p><strong>Where I Use GenAI</strong></p>
+      <ul>
+        <li><strong>Language &amp; Academic Editing:</strong> Refining grammar, clarity, and tone for English manuscripts, correspondence, and web content.</li>
+        <li><strong>Coding &amp; Technical Assistance:</strong> Understanding unfamiliar syntax and new commands, accelerating boilerplate code debugging, documentation, and refactoring in R/Python—always followed by manual verification and reproducible script checks.</li>
+        <li><strong>Literature Organization:</strong> Organizing and categorizing research topics according to specific study objectives to streamline indexing and retrieval within my local reference folders.</li>
+        <li><strong>Brainstorming &amp; Structuring:</strong> Outlining structural options for presentations, proposals, or exploring alternative perspectives during early-stage conceptualization.</li>
+      </ul>
+      <p><strong>Where I Do NOT Use GenAI</strong></p>
+      <ul>
+        <li><strong>Data &amp; Statistical Outputs:</strong> I never fabricate, alter, impute, or generate synthetic study data or statistical results using GenAI. All models (e.g., Bayesian, proportional-odds, network analysis) are executed directly in verified code environments (R/PyMC) on original datasets.</li>
+        <li><strong>Data Privacy &amp; Sensitive Information:</strong> No identifiable patient data, raw clinical records, unpublished peer-review manuscripts, or confidential collaborator datasets are ever uploaded to public GenAI tools.</li>
+        <li><strong>Citations &amp; Unread Papers:</strong> I do not rely on GenAI to generate citations or summarize unread primary papers. Every reference and factual claim is cross-checked against the original peer-reviewed source.</li>
+        <li><strong>Peer Review Integrity:</strong> When reviewing manuscripts for journals, I strictly follow editorial confidentiality policies and do not feed submissions into external AI models.</li>
+      </ul>
+      <p><strong>Accountability &amp; Disclosure</strong></p>
+      <p>When GenAI meaningfully assists in preparing a manuscript, report, or software pipeline, I disclose it clearly in accordance with the target journal's or institution's guidelines (aligned with standard academic frameworks such as the <a href="https://www.cam.ac.uk/brand-resources/content/how-we-use-generative-ai-tools" target="_blank" rel="noopener">University of Cambridge's guidance on generative AI tools</a>).</p>
+    </div>
+    <button class="post-toggle" onclick="togglePost(this)" type="button">Read more</button>
+    <div class="post-tags">
+      <span class="post-tag">How I use GenAI</span>
+      <span class="post-tag">Research Integrity</span>
+      <span class="post-tag">Reproducibility</span>
+      <span class="post-tag">Academic Standards</span>
+    </div>
+  </div>
+</article>
 <article class="blog-post" data-cat="ai-health"><div class="post-inner">
 <div class="post-meta">
 <span class="post-date">Sep 2026</span>
