@@ -917,6 +917,21 @@ a:focus-visible, button:focus-visible {
 .post-body a { color: var(--accent); text-decoration: none; }
 .post-body a:hover { text-decoration: underline; }
 .post-body strong { color: var(--text); }
+.post-body ul {
+  list-style: none;
+  padding-left: 1.1rem;
+  margin-bottom: 0.55rem;
+}
+.post-body ul li {
+  position: relative;
+  margin-bottom: 0.35rem;
+}
+.post-body ul li::before {
+  content: "–";
+  position: absolute;
+  left: -0.9rem;
+  color: var(--muted);
+}  
 .post-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.85rem; }
 .post-tag {
   font-size: 0.65rem;
